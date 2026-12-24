@@ -26,7 +26,7 @@ São capturas do sistema real, rodando com o banco de demonstração.
 
 ## Demonstração navegável
 
-O arquivo [`index.html`](index.html) é uma versão reduzida do painel, com filtros por mês e gerente. Abra em [heb-ert.github.io/lumo-vitrine](https://heb-ert.github.io/lumo-vitrine/) ou baixe o arquivo: ele também funciona sem internet.
+O arquivo [`index.html`](index.html) é uma versão reduzida do painel, com o visual do sistema, filtros por mês e gerente e os temas Grafite e Manhã. Abra em [heb-ert.github.io/lumo-vitrine](https://heb-ert.github.io/lumo-vitrine/) ou baixe o arquivo: ele também funciona sem internet.
 
 ## Tecnologias
 
