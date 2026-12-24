@@ -4,9 +4,9 @@ Painel de indicadores comerciais que criei para a Natural Gurt, indústria de la
 
 > **Todos os dados são fictícios.** Pessoas, clientes, cidades, pedidos e valores foram gerados para a demonstração.
 
-![Tela Faturamento do Lumo, com meta, projeção, evolução mensal e mix por família](img/faturamento.png)
+[![Abrir demonstração](img/abrir.svg)](https://heb-ert.github.io/lumo-vitrine/)
 
-**[Abrir a demonstração](https://heb-ert.github.io/lumo-vitrine/)**
+[![Tela Faturamento do Lumo, com meta, projeção, evolução mensal e mix por família](img/faturamento.png)](https://heb-ert.github.io/lumo-vitrine/)
 
 ## O que o painel responde
 
