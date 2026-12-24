@@ -6,6 +6,8 @@ Painel de indicadores comerciais que criei para a Natural Gurt, indústria de la
 
 ![Tela Faturamento do Lumo, com meta, projeção, evolução mensal e mix por família](img/faturamento.png)
 
+**[Abrir a demonstração](https://heb-ert.github.io/lumo-vitrine/)**
+
 ## O que o painel responde
 
 - **Meta e ritmo:** quanto foi vendido, quanto falta e quanto é preciso vender por dia útil para chegar à meta.
@@ -24,7 +26,7 @@ São capturas do sistema real, rodando com o banco de demonstração.
 
 ## Demonstração navegável
 
-O arquivo [`index.html`](index.html) é uma versão reduzida do painel, com filtros por mês e gerente. Baixe e abra no navegador: não precisa de servidor nem de internet.
+O arquivo [`index.html`](index.html) é uma versão reduzida do painel, com filtros por mês e gerente. Abra em [heb-ert.github.io/lumo-vitrine](https://heb-ert.github.io/lumo-vitrine/) ou baixe o arquivo: ele também funciona sem internet.
 
 ## Tecnologias
 
