@@ -1,6 +1,6 @@
 # Lumo
 
-Painel de indicadores comerciais que criei para a Natural Gurt, indústria de laticínios. Este repositório é a vitrine do projeto; o código do sistema é privado.
+Painel de indicadores comerciais que criei para uma indústria de laticínios. Este repositório é a vitrine do projeto; o código do sistema é privado.
 
 > **Todos os dados são fictícios.** Pessoas, clientes, cidades, pedidos e valores foram gerados para a demonstração.
 
